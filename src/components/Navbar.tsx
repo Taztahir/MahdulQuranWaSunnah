@@ -68,6 +68,14 @@ const Navbar = () => {
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
             className="fixed inset-0 z-50 bg-primary flex flex-col items-center justify-center lg:hidden"
           >
+            <button 
+              onClick={() => setIsOpen(false)}
+              className="absolute top-6 right-6 p-2 text-white/70 hover:text-white transition-colors"
+              aria-label="Close menu"
+            >
+              <X size={32} />
+            </button>
+
             <div className="flex flex-col items-center gap-12 font-playfair w-full px-6">
               <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-white/20 shadow-2xl mb-4">
                 <img src={logo} alt="Mahdul Quran Logo" className="w-full h-full object-cover" />
