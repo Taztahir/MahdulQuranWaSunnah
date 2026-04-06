@@ -1,73 +1,96 @@
-# React + TypeScript + Vite
+# 📖 Mahdul Quran Wa Sunnah
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center">
+  <img src="src/assets/MahdulQuranWaSunnah.jpeg" alt="Mahdul Quran Logo" width="180" height="180" style="border-radius: 50%; border: 4px solid #5c1809; box-shadow: 0 10px 25px rgba(92, 24, 9, 0.2);">
+  
+  <h3>معهد القرآن والسنة</h3>
+  <p><i>Empowering Muslim families with authentic Islamic education through modern, accessible, and high-quality learning programs.</i></p>
 
-Currently, two official plugins are available:
+  [![React](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=white)](#)
+  [![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?logo=vite&logoColor=white)](#)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.0-38B2AC?logo=tailwind-css&logoColor=white)](#)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript&logoColor=white)](#)
+  [![Framer Motion](https://img.shields.io/badge/Framer_Motion-11.0-FF0055?logo=framer&logoColor=white)](#)
+</div>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🌟 **Premium Islamic Aesthetic**: A modern design inspired by Islamic art and geometry, using a rich palette of deep primary red and golden secondary colors.
+- 🚀 **Buttery Smooth Scrolling**: Integrated with **Lenis** for a high-end, momentum-based scrolling experience.
+- 📱 **Fully Responsive**: Optimized for every device, featuring a custom animated mobile menu overlay.
+- 💬 **WhatsApp Integration**: Fast-track enrollment with pre-filled messages for instant inquiry.
+- ⚡ **Lightning Fast**: Built on Vite and React 19 for industry-leading performance.
+- 🧩 **Interactive Components**:
+  - **Dynamic FAQ**: Beautifully animated accordion for common queries.
+  - **Testimonials**: Social proof with stellar ratings and animated cards.
+  - **Interactive Hero**: A cinematic entrance with glassmorphism and parralax backgrounds.
+  - **Contact Gateway**: Modern inquiry forms and multiple contact channels.
 
-## Expanding the ESLint configuration
+## 🛠️ Technology Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Role | Technology |
+| :--- | :--- |
+| **Framework** | [React 19](https://react.dev/) |
+| **Build Tool** | [Vite 6](https://vitejs.dev/) |
+| **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) |
+| **Animation** | [Framer Motion](https://www.framer.com/motion/) |
+| **Smooth Scroll** | [Lenis](https://lenis.darkroom.engineering/) |
+| **Icons** | [Lucide React](https://lucide.dev/) |
+| **Language** | [TypeScript](https://www.typescriptlang.org/) |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Taztahir/MahdulQuranWaSunnah.git
+   cd MahdulQuranWaSunnah
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
+
+## 📂 Project Structure
+
+```text
+Mahdul-Quran/
+├── src/
+│   ├── assets/          # Images, logos, and static assets
+│   ├── components/      # Reusable UI components
+│   │   ├── Navbar.tsx   # Responsive navigation with logo & mobile overlay
+│   │   ├── Hero.tsx     # Cinematic entrance section
+│   │   ├── About.tsx    # Institute details and Ijazah info
+│   │   ├── Contact.tsx  # Interactive contact portal
+│   │   └── ...          # Features, FAQ, Testimonials
+│   ├── App.tsx          # Main application wrapper with Lenis integration
+│   ├── index.css        # Global styles & Tailwind v4 configuration
+│   └── main.tsx         # Application entry point
+├── public/              # Static files served at the root
+└── ...configs           # Vite, TypeScript, and Tailwind configurations
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+<div align="center">
+  <p>Built with ❤️ for the <b>Mahdul Quran Wa Sunnah</b> community.</p>
+  <p>© 2026 Mahdul Quran Wa Sunnah. All rights reserved.</p>
+</div>
