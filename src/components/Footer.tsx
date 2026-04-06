@@ -1,5 +1,6 @@
 import { Send } from 'lucide-react';
 import { Twitter, Facebook, Instagram } from './SocialIcons';
+import logo from '../assets/MahdulQuranWaSunnah.jpeg';
 
 const Footer = () => {
   return (
@@ -10,9 +11,14 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           <div className="flex flex-col gap-6">
-            <h1 className="text-2xl font-playfair tracking-wider m-0 leading-tight">
-              معهد القرآن والسنة
-            </h1>
+            <div className="flex items-center gap-4">
+              <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-white/20 shadow-lg">
+                <img src={logo} alt="Mahdul Quran Logo" className="w-full h-full object-cover" />
+              </div>
+              <h1 className="text-2xl font-playfair tracking-wider m-0 leading-tight">
+                معهد القرآن والسنة
+              </h1>
+            </div>
             <p className="text-white/60 font-montserrat text-sm leading-relaxed">
               Empowering Muslim families with authentic Islamic education through modern, accessible, and high-quality learning programs.
             </p>
