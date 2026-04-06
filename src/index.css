@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --color-primary: #5c1809;
+  --color-secondary: #f2b705;
+  --color-surface: #fdfaf5;
+  --color-accent: #8b2612;
+  --color-main: #1a1a1a;
+  --color-light: #666666;
+  --font-amiri: "Amiri", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+}
+
+:root {
+  --primary: #5c1809;
+  --secondary: #f2b705;
+  --background: #fdfaf5;
+  --surface: #ffffff;
+  --text-main: #1a1a1a;
+  --text-light: #666666;
+  --accent: #8b2612;
+
+  /* 8px grid system base */
+  --grid-unit: 8px;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-main font-montserrat antialiased;
+    background-color: var(--background);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-playfair font-bold text-primary;
+  }
+
+  .arabic {
+    @apply font-amiri;
+    direction: rtl;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-8 py-3 rounded-full font-bold transition-all hover:bg-accent active:scale-95 shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-primary px-8 py-3 rounded-full font-bold transition-all hover:brightness-110 active:scale-95 shadow-md;
+  }
+
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/20 rounded-full hover:bg-primary/40 transition-colors;
+}
