@@ -75,7 +75,7 @@ const Hero = () => {
             Explore Programs
             <span className="inline-block transition-transform transform group-hover:translate-x-1 ml-2">→</span>
           </a>
-          <a href="https://wa.me/2348050908708" target="_blank" rel="noopener noreferrer" className="btn-secondary w-full sm:w-auto text-lg px-12 border-2 border-primary/10">
+          <a href="https://wa.me/2348050908708?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20inquire%20about%20the%20classes%20at%20Mahdul%20Quran%20Wa%20Sunnah." target="_blank" rel="noopener noreferrer" className="btn-secondary w-full sm:w-auto text-lg px-12 border-2 border-primary/10">
             Enroll Today
           </a>
         </motion.div>

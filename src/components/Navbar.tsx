@@ -44,7 +44,7 @@ const Navbar = () => {
               {link.name}
             </a>
           ))}
-          <a href="https://wa.me/2348050908708" target="_blank" rel="noopener noreferrer" className="btn-primary py-3 px-8 text-xs shadow-lg shadow-primary/20">
+          <a href="https://wa.me/2348050908708?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20inquire%20about%20the%20classes%20at%20Mahdul%20Quran%20Wa%20Sunnah." target="_blank" rel="noopener noreferrer" className="btn-primary py-3 px-8 text-xs shadow-lg shadow-primary/20">
             Join Now
           </a>
         </div>
@@ -90,7 +90,7 @@ const Navbar = () => {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: navLinks.length * 0.1 }}
-                  href="https://wa.me/2348050908708"
+                  href="https://wa.me/2348050908708?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20inquire%20about%20the%20classes%20at%20Mahdul%20Quran%20Wa%20Sunnah."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-secondary mt-8 text-xl px-12 py-5"

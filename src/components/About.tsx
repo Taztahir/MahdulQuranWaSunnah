@@ -56,7 +56,7 @@ const About = () => {
             </ul>
 
             <a 
-              href="https://wa.me/2348050908708" 
+              href="https://wa.me/2348050908708?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20inquire%20about%20the%20classes%20at%20Mahdul%20Quran%20Wa%20Sunnah." 
               target="_blank" 
               rel="noopener noreferrer" 
               className="btn-primary"

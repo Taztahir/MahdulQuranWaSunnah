@@ -62,7 +62,7 @@ function App() {
           className="fixed bottom-10 right-10 z-50"
         >
           <a
-            href="https://wa.me/2348050908708"
+            href="https://wa.me/2348050908708?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20inquire%20about%20the%20classes%20at%20Mahdul%20Quran%20Wa%20Sunnah."
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 bg-[#25D366] text-white px-6 py-4 rounded-full shadow-2xl shadow-[#25D366]/50 hover:scale-110 active:scale-95 transition-transform border-2 border-white/20"
