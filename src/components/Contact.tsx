@@ -29,7 +29,9 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-primary/40 uppercase tracking-widest mb-1">Call Us</p>
-                  <p className="text-xl font-bold text-primary">+234 805 090 8708</p>
+                  <a href="tel:+2348050908708" className="text-xl font-bold text-primary hover:text-secondary transition-colors">
+                    +234 805 090 8708
+                  </a>
                 </div>
               </div>
 
@@ -39,7 +41,9 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-primary/40 uppercase tracking-widest mb-1">Email Us</p>
-                  <p className="text-xl font-bold text-primary">instituteofthequranand <br /> thesunna@gmail.com</p>
+                  <a href="mailto:instituteofthequranandthesunna@gmail.com" className="text-xl font-bold text-primary hover:text-secondary transition-colors block leading-tight">
+                    instituteofthequranand <br /> thesunna@gmail.com
+                  </a>
                 </div>
               </div>
 

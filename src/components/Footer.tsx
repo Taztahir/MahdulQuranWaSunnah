@@ -2,7 +2,11 @@ import { Send } from 'lucide-react';
 import { Facebook, Instagram, TikTok } from './SocialIcons';
 import logo from '../assets/MahdulQuranWaSunnah.jpeg';
 
-const Footer = () => {
+interface FooterProps {
+  onLegalClick: (type: 'privacy' | 'terms') => void;
+}
+
+const Footer = ({ onLegalClick }: FooterProps) => {
   return (
     <footer className="bg-primary text-white pt-24 pb-12 overflow-hidden relative">
       {/* Subtle Islamic pattern overlay */}
@@ -76,8 +80,18 @@ const Footer = () => {
             © 2026 Mahdul Quran Wa Sunnah. All rights reserved.
           </p>
           <div className="flex gap-8 text-white/40 text-[10px] uppercase tracking-[0.1em] font-bold">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+            <button 
+              onClick={() => onLegalClick('privacy')}
+              className="hover:text-white transition-colors cursor-pointer bg-transparent border-none p-0 uppercase font-bold tracking-widest"
+            >
+              Privacy Policy
+            </button>
+            <button 
+              onClick={() => onLegalClick('terms')}
+              className="hover:text-white transition-colors cursor-pointer bg-transparent border-none p-0 uppercase font-bold tracking-widest"
+            >
+              Terms of Service
+            </button>
           </div>
         </div>
       </div>

@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Features from './components/Features';
@@ -8,10 +8,13 @@ import FAQ from './components/FAQ';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import LegalModal from './components/LegalModal';
 import { motion, AnimatePresence } from 'framer-motion';
 import Lenis from 'lenis';
 
 function App() {
+  const [legalView, setLegalView] = useState<'privacy' | 'terms' | null>(null);
+
   useEffect(() => {
     const lenis = new Lenis({
       duration: 1.2,
@@ -51,8 +54,9 @@ function App() {
         <Testimonials />
         <FAQ />
         <Contact />
-        <Footer />
+        <Footer onLegalClick={setLegalView} />
         <ScrollToTop />
+        <LegalModal type={legalView} onClose={() => setLegalView(null)} />
 
         {/* WhatsApp Floating Action Button */}
         <motion.div
