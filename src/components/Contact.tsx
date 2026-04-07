@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
-import { Instagram, Twitter, Facebook, TikTok } from './SocialIcons';
+import { Instagram, Facebook, TikTok } from './SocialIcons';
 
 const Contact = () => {
   return (
