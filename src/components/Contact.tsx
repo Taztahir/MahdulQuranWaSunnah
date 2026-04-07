@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
-import { Instagram, Twitter, Facebook } from './SocialIcons';
+import { Instagram, Twitter, Facebook, TikTok } from './SocialIcons';
 
 const Contact = () => {
   return (
@@ -55,14 +55,14 @@ const Contact = () => {
             </div>
 
             <div className="flex gap-4 mt-12">
-              <a href="#" className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-all transform hover:-translate-y-2">
+              <a href="https://www.instagram.com/iotqats?igsh=MWtmOXlmOWsybGQyMQ==" className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-all transform hover:-translate-y-2">
                 <Instagram className="w-5 h-5" />
               </a>
-              <a href="#" className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-all transform hover:-translate-y-2">
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-all transform hover:-translate-y-2">
+              <a href="https://www.facebook.com/share/18gTNgm7Eu/" className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-all transform hover:-translate-y-2">
                 <Facebook className="w-5 h-5" />
+              </a>
+              <a href="https://www.tiktok.com/@iotqats" className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-all transform hover:-translate-y-2">
+                <TikTok className="w-5 h-5" />
               </a>
             </div>
           </motion.div>
